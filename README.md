@@ -161,3 +161,7 @@ MIT 協議開源。產品規則與工具沿用上游原作者的 MIT 內容；�
 <p align="center">
   <sub>活人感寫作 · Human Writing · 1.2.0 · SanHsien maintenance fork</sub>
 </p>
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
