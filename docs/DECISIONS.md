@@ -187,3 +187,13 @@ commit 水位。那兩個面向不是「查過沒發現」，是根本沒查，�
 - PR #16、#17：與上兩筆 commit 同內容（上游 squash 合併），結論同上。
 - 重審條件：上游 `AGENTS.md` 之後若寫進會影響產品檔案的契約（例如 `revision.md` 與 `check_prose.py` 的同步規則改變、版本號位置增減），隨 commit 軸抵達時連同對應的產品 commit 一起審。
 - 驗收：`python tools/check_upstream_updates.py --strict` 推進 baseline 後 exit 0；`pwsh -NoProfile -File tools\dev_check.ps1` 通過。
+
+## 2026-12-25：第八輪上游審查（PR 水位 #18，commit 水位不變）
+
+`288297b` 之後沒有新 commit，issue 水位 #11 以上沒有新項目；只有一筆新 PR。
+
+1. PR #18（open，head `2aeb71b3c128253308bbfef8817d8a3905900fa1`，6 檔 +33）：**延後（defer）**，釘在 `monitored`。
+   - 有用的部分：`SKILL.md` 在「第一關」末尾加一個示例——使用者只給三條抽象想法、要一千五百字又不讓追問時，先查公開材料，仍不足就寫短答，不用重複解釋湊字數。
+   - 延後理由：上游還沒合併，內容可能再改；它同時把版本升到 1.2.1，而本 fork 的版本號由 `tests/test_package.py` 核對，提早移植會讓版本先於上游發佈。
+   - 不採用的部分：`AGENTS.md` 的環境說明是上游維護流程，理由同 2026-11-21 對 #16 的判定。
+- 重審條件：#18 合併、關閉或 head 改變（`monitored` 會報告），合併後隨 commit 軸移植示例與版本號。
