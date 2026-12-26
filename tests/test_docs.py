@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import sys
+import re
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
@@ -66,10 +67,10 @@ def test_skill_path_checker_flags_missing_reference(tmp_path: Path) -> None:
     assert "references/missing-file.md" in problems[0]
 
 
-def test_ci_covers_python_314() -> None:
+def test_ci_runs_only_on_windows_with_oldest_and_newest_python() -> None:
     workflow = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
-    assert '"3.14"' in workflow
-    assert "windows / py3.14" in workflow
+    assert 'python-version: ["3.9", "3.14"]' in workflow
+    assert re.findall(r"runs-on: (\S+)", workflow) == ["windows-latest"]
 
 
 

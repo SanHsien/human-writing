@@ -3,7 +3,7 @@
 - Review date: 2026-08-22
 - Review baseline: R-01～R-08 已全部落地 `main`（`fix/review-findings` 分支已移除）
 - Upstream reviewed through: `4fda173f3fef7fb808f3eba991eeb2528ea4b189`
-- Primary environment: Windows 11、PowerShell、Python 3.14.7（本機）、CI Windows 3.14 / Ubuntu 3.9–3.14
+- Primary environment: Windows 11、PowerShell、Python 3.14.7（本機）、CI Windows 3.9 與 3.14
 - Status: 維護骨架可用；產品規則未改；`check_prose.py` 僅有 UTF-8 stdio 的 fork 修正
 
 ## 結論
